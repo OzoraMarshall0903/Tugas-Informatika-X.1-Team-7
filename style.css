@@ -1,0 +1,192 @@
+/* style.css */
+
+/* General Reset for Modern Look */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Smooth Scroll */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Typography Enhancements */
+body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    line-height: 1.6;
+    background-color: #FFFFFF; /* Putih */
+    color: #7B1FA2; /* Ungu teks */
+}
+
+/* Custom Radio Buttons - Softer and Modern */
+.custom-radio {
+    display: none;
+}
+
+.custom-radio + label {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    font-size: 1.1rem;
+    padding: 0.8rem 1.2rem;
+    margin-bottom: 0.5rem;
+    border: 2px solid #B39DDB; /* Ungu pastel */
+    border-radius: 25px;
+    background-color: #F8BBD0; /* Pink pastel */
+    transition: all 0.3s ease-in-out;
+    box-shadow: 0 4px 12px rgba(123, 31, 162, 0.1); /* Softer shadow */
+}
+
+.custom-radio + label:before {
+    content: "";
+    display: inline-block;
+    width: 1.4rem;
+    height: 1.4rem;
+    margin-right: 0.75rem;
+    border: 2px solid #7B1FA2; /* Ungu teks */
+    border-radius: 50%;
+    background-color: #FFFFFF;
+    transition: all 0.2s ease;
+}
+
+.custom-radio:checked + label:before {
+    background-color: #7B1FA2;
+    box-shadow: inset 0 0 0 3px #FFFFFF;
+}
+
+.custom-radio + label:hover {
+    background-color: #C5CAE9; /* Biru pastel */
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(123, 31, 162, 0.15); /* Softer hover shadow */
+}
+
+/* Glow Effect for Buttons */
+.glow-effect {
+    position: relative;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+.glow-effect:hover {
+    box-shadow: 0 0 15px rgba(123, 31, 162, 0.3); /* Softer glow */
+    transform: translateY(-2px);
+}
+
+.glow-effect::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 300%;
+    height: 300%;
+    background: radial-gradient(circle, rgba(248, 187, 208, 0.2) 0%, transparent 70%);
+    transform: translate(-50%, -50%) scale(0);
+    transition: transform 0.4s ease;
+}
+
+.glow-effect:hover::after {
+    transform: translate(-50%, -50%) scale(1);
+}
+
+/* Enhanced Button Styling */
+button {
+    border-radius: 15px;
+    padding: 0.75rem 1.5rem;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 10px rgba(123, 31, 162, 0.1); /* Softer shadow */
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(123, 31, 162, 0.15); /* Softer hover shadow */
+}
+
+/* Input Styling */
+input[type="number"] {
+    border-radius: 10px;
+    border: 2px solid #B39DDB; /* Ungu pastel */
+    padding: 0.5rem 1rem;
+    background-color: #F8BBD0; /* Pink pastel */
+    color: #7B1FA2;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 10px rgba(123, 31, 162, 0.1); /* Softer shadow */
+}
+
+input[type="number"]:focus {
+    outline: none;
+    border-color: #7B1FA2;
+    background-color: #FFFFFF;
+    box-shadow: 0 6px 15px rgba(123, 31, 162, 0.2); /* Softer focus shadow */
+}
+
+/* Progress Bar Styling */
+progress {
+    width: 100%;
+    height: 1rem;
+    border-radius: 10px;
+    background-color: #C5CAE9; /* Biru pastel */
+    box-shadow: 0 4px 10px rgba(123, 31, 162, 0.1); /* Softer shadow */
+}
+
+progress::-webkit-progress-bar {
+    background-color: #C5CAE9;
+    border-radius: 10px;
+}
+
+progress::-webkit-progress-value {
+    background-color: #7B1FA2; /* Ungu teks */
+    border-radius: 10px;
+}
+
+progress::-moz-progress-bar {
+    background-color: #7B1FA2;
+    border-radius: 10px;
+}
+
+/* Card Styling for Landing Page */
+section a {
+    transition: all 0.3s ease;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(123, 31, 162, 0.1); /* Softer shadow */
+}
+
+section a:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(123, 31, 162, 0.15); /* Softer hover shadow */
+}
+
+/* Navbar and Footer */
+nav, footer {
+    background: linear-gradient(135deg, #F8BBD0, #B39DDB); /* Gradien Pink ke Ungu pastel */
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05); /* Softer shadow */
+}
+
+/* Hero Section */
+section.bg-gradient-to-r {
+    background: linear-gradient(135deg, #C5CAE9, #B39DDB); /* Gradien Biru ke Ungu pastel */
+    border-radius: 0 0 20px 20px;
+    box-shadow: 0 4px 12px rgba(123, 31, 162, 0.1); /* Softer shadow */
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+    nav, footer {
+        padding: 1rem;
+    }
+
+    section.bg-gradient-to-r {
+        padding: 2rem 1rem;
+    }
+
+    button {
+        padding: 0.5rem 1rem;
+    }
+
+    input[type="number"] {
+        padding: 0.4rem 0.8rem;
+    }
+}
